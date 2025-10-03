@@ -1,0 +1,26 @@
+<div class="tracker-wrapper">
+  <h2>Track Your Progress</h2>
+
+  <form (ngSubmit)="saveProgress()" #progressForm="ngForm">
+    <label>
+      Date:
+      <input type="date" name="date" [(ngModel)]="progress.date" required />
+    </label>
+
+    <label>
+      Notes:
+      <textarea name="notes" [(ngModel)]="progress.notes" rows="4"></textarea>
+    </label>
+
+    <label>
+      Mood:
+      <select name="mood" [(ngModel)]="progress.mood">
+        <option value="😊">😊 Great</option>
+        <option value="😐">😐 Okay</option>
+        <option value="😔">😔 Struggling</option>
+      </select>
+    </label>
+
+    <button type="submit">Save Entry</button>
+  </form>
+</div>

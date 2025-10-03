@@ -1,0 +1,77 @@
+/* 🧁 Section container */
+.section {
+  background-color: var(--section-bg, #f0fff4); /* pastel mint fallback */
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  font-family: var(--font-family);
+}
+
+/* 🧘 Exercise card layout */
+.exercise-card {
+  background-color: var(--accent-color);
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.exercise-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 0 12px var(--primary-color);
+}
+
+/* 🏃 Exercise title */
+.exercise-card h3 {
+  font-size: 1.3rem;
+  color: var(--primary-color);
+  margin: 0;
+  font-family: var(--font-family);
+}
+
+/* 🧍 Description text */
+.exercise-card p {
+  font-size: 1rem;
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* 🎯 Filter buttons */
+.filter-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-button {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: var(--font-family);
+}
+
+.filter-button:hover {
+  background-color: var(--primary-color);
+}
+
+/* 📱 Responsive tweaks */
+@media (max-width: 768px) {
+  .exercise-card {
+    padding: 1rem;
+  }
+
+  .filter-group {
+    flex-direction: column;
+  }
+}

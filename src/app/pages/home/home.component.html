@@ -1,0 +1,44 @@
+<div class="home-layout">
+  <!-- 🌿 Sidebar Navigation -->
+  <aside class="sidebar-nav">
+    <ul>
+      <li><a routerLink="/diet-plans">🥗 Diet Plans</a></li>
+      <li><a routerLink="/mindset">🧠 Mindset</a></li>
+      <li><a routerLink="/progress-tracker">📈 Progress Tracker</a></li>
+      <li><a routerLink="/exercise-library">🏋️ Exercise Library</a></li>
+      <li><a routerLink="/customize-avatar">🎨 Customize Avatar</a></li>
+    </ul>
+  </aside>
+
+  <!-- 🌸 Main Content -->
+  <div class="main-content">
+    <h1 class="brand-title">
+      <a routerLink="/customize-avatar" class="brand-link">Fit at Any Size →</a>
+    </h1>
+    <p>Join the community and explore your wellness journey at every stage.</p>
+
+    <!-- 🥗 Diet Plans Section -->
+    <section class="homepage-section">
+      <h2>Featured Diet Plans</h2>
+      <app-diet-plans></app-diet-plans>
+    </section>
+
+    <!-- 🧠 Mindset Section -->
+    <section class="homepage-section">
+      <h2>Mindset Tips</h2>
+      <app-mindset></app-mindset>
+    </section>
+
+    <!-- 🏋️ Exercise Library Section -->
+    <section class="homepage-section">
+      <h2>Exercise Library</h2>
+      <app-exercise-library></app-exercise-library>
+    </section>
+
+    <!-- 🎨 Avatar Display -->
+    <div class="avatar-display">
+      <app-avatar-customizer [avatar]="savedAvatar"></app-avatar-customizer>
+      <a routerLink="/customize-avatar" class="avatar-link">🎨 Customize Your Avatar</a>
+    </div>
+  </div>
+</div>

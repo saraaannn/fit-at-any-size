@@ -1,0 +1,67 @@
+/* 🌸 Section styling */
+.section {
+  background-color: var(--section-bg, #fef6fb);
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  font-family: var(--font-family);
+}
+
+/* 📝 List items */
+ul li {
+  padding: 0.5rem 0;
+  font-size: 1.1rem;
+  color: #6f42c1; /* Optional: replace with var(--text-accent) */
+  font-family: var(--font-family);
+}
+
+/* 💬 Textarea styling */
+textarea {
+  border-radius: 8px;
+  background-color: #fffafc;
+  border: 1px solid #ffe4e1;
+  padding: 0.75rem;
+  font-family: var(--font-family);
+  width: 100%;
+  resize: vertical;
+}
+
+/* 🎀 Button styling */
+button {
+  margin-top: 0.5rem;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: var(--font-family);
+}
+
+button:hover {
+  background-color: var(--accent-color);
+}
+
+/* 🧁 Community card styling */
+.community-card {
+  background-color: var(--primary-color);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: transform 0.3s ease;
+}
+
+.community-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 10px var(--accent-color);
+  animation: sparkle 0.6s ease-in-out;
+}
+
+/* ✨ Optional sparkle animation */
+@keyframes sparkle {
+  0% { box-shadow: 0 0 0 var(--accent-color); }
+  50% { box-shadow: 0 0 10px var(--accent-color); }
+  100% { box-shadow: 0 0 0 var(--accent-color); }
+}

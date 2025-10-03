@@ -1,0 +1,48 @@
+.tracker-wrapper {
+  background-color: #fceaff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(200, 150, 255, 0.2);
+  font-family: 'Poppins', sans-serif;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+h2 {
+  color: #6a1b9a;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #6a1b9a;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #e0b3ff;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff85c1;
+  box-shadow: 0 0 8px #ffb3ff;
+}

@@ -1,0 +1,44 @@
+.home-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fff0f5; /* soft blush background */
+  font-family: 'Poppins', sans-serif;
+}
+
+.sidebar-nav {
+  width: 240px;
+  background-color: #fceaff;
+  padding: 2rem 1rem;
+  border-right: 2px solid #e0b3ff;
+  box-shadow: 2px 0 8px rgba(200, 150, 255, 0.2);
+}
+
+.brand-title {
+  font-family: 'Cute Font', cursive;
+  font-size: 1.8rem;
+  color: #ff69b4;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 5px #ffc0cb;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-links li {
+  margin-bottom: 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #6a1b9a;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff69b4;
+  text-shadow: 0 0 6px #ffb3ff;
+}

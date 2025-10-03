@@ -1,0 +1,114 @@
+body {
+  background-color: #fffafc;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+.navbar {
+  background-color: #fdf6f0;
+  border-bottom: 2px solid #ffe4e1;
+}
+
+.nav-link {
+  color: #6c757d;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff69b4;
+  text-shadow: 0 0 5px #ffc0cb;
+}
+.btn-success {
+  background-color: #b2f2bb;
+  border-color: #a3e4b3;
+  color: #2f855a;
+}
+
+.btn-success:hover {
+  background-color: #d3f9d8;
+  box-shadow: 0 0 10px #c3f3c3;
+}
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background-color: #fff0f5;
+}
+
+.card-header {
+  font-weight: bold;
+  background-color: #ffe4e1;
+  color: #6f42c1;
+}
+body {
+  background-color: #fffafc;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+.navbar {
+  background-color: #fdf6f0;
+  border-bottom: 2px solid #ffe4e1;
+}
+
+.nav-link {
+  color: #6c757d;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ff69b4;
+  text-shadow: 0 0 5px #ffc0cb;
+}
+.btn-success {
+  background-color: #b2f2bb;
+  border-color: #a3e4b3;
+  color: #2f855a;
+}
+
+.btn-success:hover {
+  background-color: #d3f9d8;
+  box-shadow: 0 0 10px #c3f3c3;
+}
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  background-color: #fff0f5;
+}
+
+.card-header {
+  font-weight: bold;
+  background-color: #ffe4e1;
+  color: #6f42c1;
+}
+.affirmation {
+  background-color: #e6e6fa;
+  border-left: 5px solid #ff69b4;
+  padding: 1rem 1.5rem;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #6f42c1;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.carousel-item {
+  border-radius: 12px;
+  background-color: #fdf6f0;
+  padding: 2rem;
+  color: #6c757d;
+  transition: background-color 0.5s ease;
+}
+
+.carousel-item h4 {
+  color: #ff69b4;
+  font-weight: 600;
+}
+footer {
+  background-color: #fdf6f0;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #999;
+  border-top: 1px solid #ffe4e1;
+}
+.sparkle-hover:hover {
+  box-shadow: 0 0 12px #ffc0cb;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}

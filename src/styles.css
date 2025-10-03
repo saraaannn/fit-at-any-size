@@ -1,1 +1,50 @@
-/* You can add global styles to this file, and also import other style files */
+.home-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fff0f5;
+  font-family: 'Poppins', sans-serif;
+}
+
+.sidebar-nav {
+  width: 240px;
+  background: linear-gradient(to bottom, #fceaff, #f8dfff);
+  padding: 2rem 1rem;
+  border-right: 2px solid #e0b3ff;
+  box-shadow: 2px 0 8px rgba(200, 150, 255, 0.2);
+}
+
+.brand-link {
+  text-decoration: none;
+  color: #ff69b4;
+  font-family: 'Cute Font', cursive;
+  font-size: 2rem;
+  text-shadow: 0 0 6px #ffc0cb;
+  transition: all 0.3s ease;
+}
+
+.brand-link:hover {
+  color: #ff85c1;
+  text-shadow: 0 0 10px #ffb3ff;
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-links li {
+  margin-bottom: 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #6a1b9a;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff69b4;
+  text-shadow: 0 0 8px #ffb3ff;
+}
